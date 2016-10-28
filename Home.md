@@ -19,8 +19,8 @@ The pyEnsemblRest project is available under GPL version 3 license. Please consu
   - [Search for GO terms](https://github.com/bunop/pyEnsemblRest/wiki/Usage#search-for-go-terms)
 
 <!-- references -->
-EnsEMBL-Rest: http://rest.ensembl.org/
-LICENSE: https://github.com/pyOpenSci/pyEnsemblRest/blob/master/LICENSE.rst
+[EnsEMBL-Rest]: http://rest.ensembl.org/
+[LICENSE]: https://github.com/pyOpenSci/pyEnsemblRest/blob/master/LICENSE.rst
 
 <!-- info on merging wiki updates
 https://gist.github.com/larrybotha/10650410
