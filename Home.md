@@ -3,11 +3,11 @@ pyEnsemblRest wiki
 A wrapper for the EnsEMBL REST API
 ******
 
-Welcome to the pyEnsemblRest wiki! This software is a wrapper for the [EnsEMBL REST API](EnsEMBL-Rest)
+Welcome to the pyEnsemblRest wiki! This software is a wrapper for the [EnsEMBL REST API][EnsEMBL-Rest]
 
 ## Licensing
 
-The pyEnsemblRest project is available under GPL version 3 license. Please consult the [LICENSE.rst](LICENSE) file for more information.
+The pyEnsemblRest project is available under GPL version 3 license. Please consult the [LICENSE.rst][LICENSE] file for more information.
 
 ## Contents
 
