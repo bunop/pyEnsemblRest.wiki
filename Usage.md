@@ -32,14 +32,13 @@ Search for GO terms
 Suppose you need to get the GO annotation for a known ensembl gene. Those type of annotations
 are external to ensembl annotation pipeline, and so they are parts of **Cross References** endpoints.
 Take a look at the [GET xrefs/id/:id][xref-by-id] endpoint and its parameters: it needs
-the EnsEMBL stable id as required parameters; other parameter are not optional but could
+the *EnsEMBL stable id* as required parameters; other parameters are optional but could
 be specified as described by this endpoint. The `ensemblrest` methods are named with
 `get`, the name of the endpoints, the word `By` and the required parameter, so to get xref by id,
 I need to search for `getXrefById` method (the first element of each word after get is in capital
-letter). Methods with `Multiple` words inside name, act as the methods without `Multiple`,
-but implements `POST` requests, and could search for multiple values at the same time.
-By inspecting the [GET xrefs/id/:id][xref-by-id] endpoint, you can find such
-description for the `all_levels` parameter:
+letter). Methods with `Multiple` words inside name, act as the others but implement `POST` requests,
+and could search for multiple values at the same time. By inspecting the [GET xrefs/id/:id][xref-by-id]
+endpoint, you can find such description for the `all_levels` parameter:
 
 > Set to find all genetic features linked to the stable ID, and fetch all external references for them.
 Specifying this on a gene will also return values from its transcripts and translations
@@ -84,5 +83,5 @@ print(ontologies)
 [ensemblgenome-rest]: http://rest.ensemblgenomes.org/
 [ensembl]: http://www.ensembl.org/index.html
 [ensemblgenomes]: http://ensemblgenomes.org/
-[xref-by-id]: `http://rest.ensemblgenomes.org/documentation/info/xref_id`
+[xref-by-id]: http://rest.ensemblgenomes.org/documentation/info/xref_id
 [ontology-by-id]: http://rest.ensemblgenomes.org/documentation/info/ontology_id
